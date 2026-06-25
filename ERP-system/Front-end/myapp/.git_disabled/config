@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://samar-cod:YOUR_TOKEN_HERE@github.com/samar-cod/Erp-system.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
